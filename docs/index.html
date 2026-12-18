@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DSA-TakeUForward — C++ practice from Take U Forward</title>
+  <meta name="description" content="C++ practice files for Take U Forward topics: star and number patterns, basic maths, recursion, and STL pairs. Compile each .cpp with g++ and run it locally.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://siddhubn.github.io/DSA-TakeUForward/">
+  <meta property="og:title" content="DSA-TakeUForward">
+  <meta property="og:description" content="C++ practice files for Take U Forward topics: star and number patterns, basic maths, recursion, and STL pairs. Compile each .cpp with g++ and run it locally.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://siddhubn.github.io/DSA-TakeUForward/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#content">DSA-TakeUForward</a>
+      <nav class="site-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#what">What it is</a></li>
+          <li><a href="#used">Where it's used</a></li>
+          <li><a href="#run">Run locally</a></li>
+          <li><a href="#stack">Tech stack</a></li>
+          <li><a href="#future">Future scope</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="content">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">C++ · Take U Forward</p>
+          <h1 id="content" tabindex="-1">DSA-TakeUForward</h1>
+          <p class="tagline">Daily C++ practice for patterns, basic maths, recursion, and STL while working through Take U Forward.</p>
+          <ul class="badges" aria-label="Technologies">
+            <li>C++</li>
+            <li>g++</li>
+            <li>iostream</li>
+            <li>STL</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-github" href="https://github.com/Siddhubn/DSA-TakeUForward">View on GitHub</a>
+          </div>
+        </div>
+        <aside class="hero-aside">
+          <svg class="mark" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+            <rect x="18" y="18" width="124" height="124" stroke="#e10600" stroke-width="3"/>
+            <path d="M40 48h80M40 72h56M40 96h68M40 120h40" stroke="#ffffff" stroke-width="3" stroke-linecap="square"/>
+            <rect x="112" y="108" width="18" height="18" fill="#e10600"/>
+          </svg>
+          <dl class="aside-facts">
+            <div>
+              <dt>Files</dt>
+              <dd>5 <code>.cpp</code> practice files</dd>
+            </div>
+            <div>
+              <dt>Patterns</dt>
+              <dd>1–22 in <code>patterns.cpp</code></dd>
+            </div>
+            <div>
+              <dt>Topics</dt>
+              <dd>Maths, recursion, STL pairs</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="what" aria-labelledby="what-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">01</p>
+          <h2 id="what-heading">What it is</h2>
+        </div>
+        <div class="prose">
+          <p>This repo holds C++ practice code written while studying Take U Forward. The README says new work is posted as practice continues. There is no app server and no package manager. Each file is a standalone program you compile and run.</p>
+          <p>The root holds <code>main.cpp</code>, <code>patterns.cpp</code>, <code>Basic Maths.cpp</code>, <code>Recursion.cpp</code>, and <code>STL.cpp</code>. A compiled Windows binary sits at <code>output/Recursion.exe</code>.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3><code>patterns.cpp</code></h3>
+            <p>Defines <code>pattern1</code> through <code>pattern22</code>, plus <code>pattern10a</code>, <code>pattern10b</code>, and <code>pattern21b</code>. <code>main</code> asks for a pattern number, a test-case count, and <code>n</code>, then prints that pattern.</p>
+          </article>
+          <article class="card">
+            <h3><code>Basic Maths.cpp</code></h3>
+            <p>Helpers for digit extraction, digit count, reverse, palindrome, Armstrong numbers, divisors, prime checks, and GCD, including an Euclidean version. <code>main</code> calls a fixed set of those helpers with sample inputs.</p>
+          </article>
+          <article class="card">
+            <h3><code>Recursion.cpp</code></h3>
+            <p>Lecture-style helpers: print a name or numbers, parameter and functional sum and factorial, reverse an array, string palindrome, and Fibonacci. <code>main</code> currently prints <code>fibonacci_2(4)</code>.</p>
+          </article>
+          <article class="card">
+            <h3><code>STL.cpp</code></h3>
+            <p><code>pairs_ps</code> reads participant names and scores into a <code>pair&lt;string,int&gt;</code> array, prints the board, and reports the highest score. An older <code>pairs</code> demo is commented out. <code>vectors</code> is declared and empty.</p>
+          </article>
+          <article class="card">
+            <h3><code>main.cpp</code></h3>
+            <p>A short nested loop that prints a fixed 4×4 grid of <code>*</code> characters. It does not take input.</p>
+          </article>
+          <article class="card">
+            <h3><code>output/</code></h3>
+            <p>Contains <code>Recursion.exe</code>, a PE32 Windows console build of the recursion file. It is not used by the other sources.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="used" aria-labelledby="used-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">02</p>
+          <h2 id="used-heading">Where it's used</h2>
+        </div>
+        <div class="prose">
+          <p>This is personal study code, not a library or service. You open a file, compile it, and run that binary to see the console output for that topic.</p>
+        </div>
+        <div class="split-grid">
+          <article class="card">
+            <h3>Pattern drills</h3>
+            <p>Run <code>patterns.cpp</code>, pick a pattern number, and try several values of <code>n</code> for the same shape.</p>
+          </article>
+          <article class="card">
+            <h3>Number basics</h3>
+            <p>Run <code>Basic Maths.cpp</code> to walk through the sample digit, divisor, prime, and GCD calls already wired in <code>main</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Recursion walkthrough</h3>
+            <p>Change which helper <code>Recursion.cpp</code> calls from <code>main</code> when you want a different lecture example on the console.</p>
+          </article>
+          <article class="card">
+            <h3>STL pairs practice</h3>
+            <p>Run <code>STL.cpp</code>, enter a participant count, then names and scores, to exercise <code>pair</code> storage and a simple max scan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="run" aria-labelledby="run-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">03</p>
+          <h2 id="run-heading">Run it locally</h2>
+        </div>
+        <div class="prose">
+          <h3>Prerequisites</h3>
+          <ul class="plain-list">
+            <li>A C++ compiler with <code>g++</code> on your <code>PATH</code>. The sources use standard headers such as <code>&lt;iostream&gt;</code>, <code>&lt;string&gt;</code>, and <code>&lt;bits/stdc++.h&gt;</code>.</li>
+            <li>No environment variables. Nothing in the repo reads a <code>.env</code> file or process environment for configuration.</li>
+          </ul>
+        </div>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Clone</p>
+            <div class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="cmd-clone" aria-label="Copy clone commands">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-clone">git clone https://github.com/Siddhubn/DSA-TakeUForward.git
+cd DSA-TakeUForward</code></pre>
+        </div>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Compile and run patterns</p>
+            <div class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="cmd-patterns" aria-label="Copy patterns build commands">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-patterns">g++ patterns.cpp -o patterns
+./patterns</code></pre>
+        </div>
+        <p>The program prompts for a pattern number, a test-case count, and <code>n</code>. Quote the filename when you compile <code>Basic Maths.cpp</code> because of the space.</p>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Compile and run basic maths</p>
+            <div class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="cmd-maths" aria-label="Copy basic maths build commands">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-maths">g++ "Basic Maths.cpp" -o basic_maths
+./basic_maths</code></pre>
+        </div>
+        <p>As checked in, that compile fails on Linux and macOS because the file includes <code>&lt;bits\stdc++.h&gt;</code> with a backslash. Change it to a forward slash, or use a toolchain that accepts the Windows-style path, then rebuild.</p>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Compile and run recursion</p>
+            <div class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="cmd-recursion" aria-label="Copy recursion build commands">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-recursion">g++ Recursion.cpp -o recursion
+./recursion</code></pre>
+        </div>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Compile and run STL pairs</p>
+            <div class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="cmd-stl" aria-label="Copy STL build commands">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-stl">g++ STL.cpp -o stl
+./stl</code></pre>
+        </div>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Compile and run the small star grid</p>
+            <div class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="cmd-main" aria-label="Copy main build commands">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-main">g++ main.cpp -o main
+./main</code></pre>
+        </div>
+        <p>On Windows, run the matching <code>.exe</code> name instead of <code>./...</code>. The checked-in <code>output/Recursion.exe</code> is already a Windows build of the recursion file.</p>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">04</p>
+          <h2 id="stack-heading">Tech stack</h2>
+        </div>
+        <ul class="stack">
+          <li>
+            <strong>C++</strong>
+            <p>All practice sources are <code>.cpp</code> files at the repo root. There is no CMake, Makefile, or other build config.</p>
+          </li>
+          <li>
+            <strong>g++</strong>
+            <p>The usual way to build here is <code>g++ &lt;file&gt;.cpp -o &lt;name&gt;</code>, then run the binary. The README does not list a compiler; the sources are plain C++.</p>
+          </li>
+          <li>
+            <strong>Standard library headers</strong>
+            <p><code>patterns.cpp</code> and <code>STL.cpp</code> include <code>&lt;iostream&gt;</code> (and <code>&lt;string&gt;</code> in <code>STL.cpp</code>). <code>main.cpp</code> and <code>Recursion.cpp</code> use <code>&lt;bits/stdc++.h&gt;</code>. <code>Basic Maths.cpp</code> includes <code>&lt;bits\stdc++.h&gt;</code> with a backslash in the path.</p>
+          </li>
+          <li>
+            <strong>STL types in use</strong>
+            <p><code>Basic Maths.cpp</code> uses <code>vector</code> and <code>sort</code> for divisors. <code>STL.cpp</code> uses <code>pair&lt;string,int&gt;</code> for the scoreboard. Recursion helpers use arrays and <code>string</code>.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="future" aria-labelledby="future-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">05</p>
+          <h2 id="future-heading">Future scope</h2>
+        </div>
+        <div class="prose">
+          <p>These are the next steps already implied by the files, not a new product plan.</p>
+        </div>
+        <ol class="steps">
+          <li>Fill in <code>vectors()</code> in <code>STL.cpp</code>. The function is declared and empty while <code>main</code> only calls <code>pairs_ps</code>.</li>
+          <li>Add the Lecture 6 subsequence examples under the existing <code>//Lecture 6: Recursion on Subsequences</code> comment in <code>Recursion.cpp</code>. That section has no code yet.</li>
+          <li>Read the a/b choice in <code>patterns.cpp</code> for cases 10 and 21. Both declare <code>choice</code> and branch on <code>'a'</code>/<code>'b'</code>, but neither reads input into <code>choice</code>.</li>
+          <li>Return the recursive result from <code>check_string_palindrome</code>. The recursive call is made without <code>return</code>, so the <code>bool</code> path is incomplete.</li>
+          <li>Normalize the <code>Basic Maths.cpp</code> include to <code>&lt;bits/stdc++.h&gt;</code> (forward slashes), matching <code>Recursion.cpp</code> and <code>main.cpp</code>, so non-Windows toolchains parse the header path cleanly.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Built by <a href="https://github.com/Siddhubn">Siddharth B N</a></p>
+    </div>
+  </footer>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.75"></rect>
+      <path d="M16 8V5H4v12h3" fill="none" stroke="currentColor" stroke-width="1.75"></path>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+  </svg>
+  <script src="script.js"></script>
+</body>
+</html>
